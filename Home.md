@@ -5,7 +5,9 @@ A start to plot down the roadmap, and what do release in what order, and when.
 ## MVP1 - Release later half of March(?)
 * 2 pagetypes: **list page** (players) + **player page** (detailed stats).
 * Select list in header to change view range (seasons)
-* Filter out all non-standard duel games?
+* Filter out dmm4 games
+* Flags - how do we assign a country flag to a ![](https://www.quakeworld.nu/wiki/images/c/ce/Flag_pl.gif) player? Talked about manually assigning, possibly even via an open form for anyone to assign flag to anyone.
+
 ### List page 
 * Daily activity chart showing amount of games per day past ~30 days. Interactive header element. 
 * Main table with sortable columns for `Flag, Player, # of Games, # of Opponents, Win%, FPG%, LG ACC%, Last recorded game`
@@ -22,7 +24,7 @@ A start to plot down the roadmap, and what do release in what order, and when.
 * TBD
 
 ## MVP3 - Release fall 2020
-* Filter games dmm3/dmm4
+* Ability to toggle dmm3/dmm4
 * TBD
 
 # Links

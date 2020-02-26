@@ -2,26 +2,26 @@ Welcome to the quake-stats wiki!
 
 A start to plot down the roadmap, and what do release in what order, and when.
 
-# MVP1 - Release later half of March(?)
+## MVP1 - Release later half of March(?)
 * 2 pagetypes: **list page** (players) + **player page** (detailed stats).
 * Select list in header to change view range (seasons)
 * Filter out all non-standard duel games?
-## List page 
+### List page 
 * Daily activity chart showing amount of games per day past ~30 days. Interactive header element. 
 * Main table with sortable columns for `Flag, Player, # of Games, # of Opponents, Win%, FPG%, LG ACC%, Last recorded game`
 
-## Player page
+### Player page
 * Top level stats: `# of Games, # of Opponents, winrate%, frags-per-game%, lg acc%, most played map`
 * Medals in 6 categories and 4 unlockable tiers ([Overview](http://blaps.se/qw/stats/header.html) | [Definitions](https://docs.google.com/spreadsheets/d/1MtQ4TF3g6XuyTUSiPRXAMdRMo1TNdlhjRzY3nLNS1j8/edit#gid=0)) 
 * Recent games table (8 rows) - how to navigate to older games?
 * Opponents table (all rows)
 * Maps table (all rows)
 
-# MVP2 - Release May(?)
+## MVP2 - Release May(?)
 * 'Yesterdays breaking news' ticker flashing highlights from yesterday.
 * TBD
 
-# MVP3 - Release fall 2020
+## MVP3 - Release fall 2020
 * Filter games dmm3/dmm4
 * TBD
 

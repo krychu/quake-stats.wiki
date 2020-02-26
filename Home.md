@@ -3,7 +3,7 @@ Welcome to the quake-stats wiki!
 A start to plot down the roadmap, and what do release in what order, and when.
 
 # MVP1 - Release later half of March(?)
-* 2 pagetypes: initial list page (players) + details page (player stats).
+* 2 pagetypes: **list page** (players) + **player** page (detailed stats).
 * Select list in header to change view range (seasons)
 * Filter out all non-standard duel games?
 ## List page 

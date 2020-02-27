@@ -38,4 +38,5 @@ https://projects.invisionapp.com/share/AFVJG0P8WG7#/screens/400615946
 http://blaps.se/qw/stats/header.html
 
 # Backlog
+* Global selector to filter games on matchtag ('How many of these games were tourney games?')
 * winrate over time: in opponents table, in player row you see say Jan winrate: 44%, Dec winrate: 43%, Nov winrate: 40%. Or instead of this a little bar chart with winrate over time, or just +4% in the last 6 months
